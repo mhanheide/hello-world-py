@@ -1,8 +1,8 @@
 # Hello World Py
 
-A simple Python project to practise the basics.
+A simple Python project to practice the basics.
 
-## Uasge
+## Usage
 
 Run the main script:
 
@@ -13,4 +13,4 @@ python main.py
 ## Features
 
 - Greets the user by name
-- Counts down form a given number
+- Counts down from a given number
